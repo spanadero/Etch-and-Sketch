@@ -17,3 +17,18 @@
     border-width: 2px;
     border-style: solid;
 }
+
+#btn {
+    background-color: orange;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#btn:hover {
+    background-color: red;
+}
